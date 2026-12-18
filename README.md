@@ -8,6 +8,7 @@ This repository includes clean, well-documented implementations in one or more p
 | ------- |
 | [0001-two-sum](https://github.com/ambika091077/LEETCODE/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/ambika091077/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ambika091077/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Hash Table
 |  |
@@ -43,4 +44,20 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ambika091077/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
