@@ -11,6 +11,7 @@ This repository includes clean, well-documented implementations in one or more p
 | [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0198-house-robber](https://github.com/ambika091077/LEETCODE/tree/master/0198-house-robber) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ambika091077/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/ambika091077/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@ This repository includes clean, well-documented implementations in one or more p
 | [0062-unique-paths](https://github.com/ambika091077/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ambika091077/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/ambika091077/LEETCODE/tree/master/0198-house-robber) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/ambika091077/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Stack
 |  |
 | ------- |
@@ -74,4 +76,8 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ambika091077/LEETCODE/tree/master/0062-unique-paths) |
+## Matrix
+|  |
+| ------- |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/ambika091077/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
 <!---LeetCode Topics End-->
