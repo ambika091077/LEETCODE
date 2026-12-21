@@ -29,6 +29,7 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ambika091077/LEETCODE/tree/master/0013-roman-to-integer) |
+| [1021-remove-outermost-parentheses](https://github.com/ambika091077/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 ## Linked List
 |  |
 | ------- |
@@ -67,6 +68,7 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ambika091077/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [1021-remove-outermost-parentheses](https://github.com/ambika091077/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -83,4 +85,8 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ambika091077/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/ambika091077/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
